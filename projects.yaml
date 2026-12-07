@@ -3424,3 +3424,8 @@ projects:
       AI models, estimate workload architecture costs, and check datacenter
       compliance across 33 cloud providers.
     category: cloud-platforms
+  - github_id: siriani/precos-mcp
+    description: >-
+      Read-only MCP server with prices of Brazilian supermarkets: product search,
+      store and city comparison and basket pricing, with capture time on every price.
+    category: other-tools-and-integrations
